@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+tf_env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# TensorFlow / ML
+*.h5
+*.pb
+*.ckpt
+*.keras
+saved_model/
+logs/
+tensorboard_logs/
+
+# Data files (downloaded by notebooks)
+*.zip
+horse-or-human/
+horse-or-human.zip
+validation-horse-or-human.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Large files
+*.csv
+*.dat
+*.log
