@@ -1,11 +1,13 @@
 # TensorFlow Tutorial - Interactive Jupyter Notebooks
 
-Welcome to the TensorFlow tutorial series! These interactive notebooks are designed to help students learn the fundamentals of TensorFlow and deep learning through hands-on examples.
+Welcome to the TensorFlow tutorial series! These interactive notebooks are designed to help colleagues learn the fundamentals of TensorFlow and deep learning through hands-on examples.
 
-## 📚 Course Structure
+## � Quick Start - Click to Launch!
+
+**Run these notebooks directly in your browser - no setup required!**
 
 ### Chapter 1: Introduction to TensorFlow and Neural Networks
-**File**: `chapter_1/Chapter_1_Introduction_to_TensorFlow.ipynb`
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gsstephenson/tensorflow_tutorial/blob/main/chapter_1/Chapter_1_Introduction_to_TensorFlow.ipynb)
 
 Learn the basics of TensorFlow and neural networks by building a simple model that learns linear relationships.
 
@@ -16,14 +18,12 @@ Learn the basics of TensorFlow and neural networks by building a simple model th
 - Making predictions
 - Visualizing model learning
 
-**Prerequisites**: Basic Python knowledge
-
 **Duration**: ~30-45 minutes
 
 ---
 
 ### Chapter 2: Image Classification with CNNs
-**File**: `chapter_2/Chapter_2_Image_Classification_CNN.ipynb`
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gsstephenson/tensorflow_tutorial/blob/main/chapter_2/Chapter_2_Image_Classification_CNN.ipynb)
 
 Build a Convolutional Neural Network (CNN) to classify images of horses and humans.
 
@@ -35,33 +35,37 @@ Build a Convolutional Neural Network (CNN) to classify images of horses and huma
 - Model evaluation and visualization
 - Understanding overfitting
 
-**Prerequisites**: Chapter 1 completion
-
 **Duration**: ~1-1.5 hours
 
 ---
 
-## 🚀 Getting Started
+## � How to Use These Notebooks
 
-### Option 1: Run on Google Colab (Recommended for Beginners)
+### Option 1: Google Colab (Recommended - Zero Setup!)
 
-1. Go to [Google Colab](https://colab.research.google.com/)
-2. Click **File → Upload notebook**
-3. Upload the `.ipynb` file from this repository
-4. Run the cells sequentially (Shift+Enter)
+**Just click the badges above!** The notebooks will open directly in Google Colab where you can:
+- Run all code interactively in your browser
+- Get free GPU access for faster training
+- No installation or setup required
+- All data downloads automatically
+- Changes are saved to your Google Drive
 
-**Benefits:**
-- No installation required
-- Free GPU access
-- Cloud-based, accessible anywhere
+### Option 2: GitHub Codespaces (Cloud Development Environment)
 
-### Option 2: Run Locally with Jupyter
+1. Click the **Code** button at the top of this repository
+2. Select **Codespaces** → **Create codespace on main**
+3. Wait for the environment to load (~1-2 minutes)
+4. Install dependencies: `pip install -r requirements.txt`
+5. Run: `jupyter notebook`
+6. Open the notebooks and start coding!
 
-#### Installation Steps:
+### Option 3: Run Locally with Jupyter
+
+If you prefer to run on your own machine:
 
 ```bash
-# Clone or download this repository
-git clone <your-repo-url>
+# Clone this repository
+git clone https://github.com/gsstephenson/tensorflow_tutorial.git
 cd tensorflow_tutorial
 
 # Create a virtual environment (optional but recommended)
@@ -69,21 +73,13 @@ python -m venv tf_env
 source tf_env/bin/activate  # On Windows: tf_env\Scripts\activate
 
 # Install required packages
-pip install tensorflow jupyter matplotlib numpy
+pip install -r requirements.txt
 
 # Launch Jupyter Notebook
 jupyter notebook
 ```
 
 Then navigate to the chapter folder and open the notebook.
-
-### Option 3: Run on GitHub Codespaces
-
-1. Fork this repository
-2. Click the **Code** button → **Codespaces** → **Create codespace on main**
-3. Install dependencies: `pip install tensorflow jupyter matplotlib numpy`
-4. Run: `jupyter notebook --no-browser --port=8888`
-5. Open the provided URL in your browser
 
 ---
 
@@ -120,7 +116,7 @@ Then navigate to the chapter folder and open the notebook.
 
 ## 🎯 Learning Objectives
 
-By the end of this tutorial series, students will be able to:
+By the end of this tutorial series, colleagues will be able to:
 
 - [ ] Understand the fundamentals of neural networks
 - [ ] Build and train models using TensorFlow/Keras
@@ -198,7 +194,7 @@ pip install tensorflow==2.14.0
 
 ## 🤝 Contributing
 
-Students and educators are welcome to contribute improvements!
+Colleagues and collaborators are welcome to contribute improvements!
 
 - Report issues or bugs
 - Suggest new examples or exercises
@@ -217,9 +213,9 @@ This tutorial is provided for educational purposes. Feel free to use and modify 
 
 ### Suggested Teaching Approach:
 
-1. **Pre-class**: Have students set up their environment
+1. **Pre-class**: Have colleagues set up their environment
 2. **In-class**: Walk through notebooks together, pausing for discussions
-3. **Lab time**: Students work on exercises with instructor support
+3. **Lab time**: Colleagues work on exercises with instructor support
 4. **Homework**: Additional experimentation and parameter tuning
 5. **Assessment**: Mini-project applying learned concepts
 
